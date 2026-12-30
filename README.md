@@ -2,9 +2,43 @@
 
 Swing in front of a stone wall or a doorway and watch the background bend along the blade's path. Main Weapon Air Ripples uses the game's own refraction effect to replace colored trails while keeping the weapon visible and the original motion and timing intact.
 
-[**Download on Nexus Mods**](https://www.nexusmods.com/phantombladezero/mods/2233?tab=files) · [Required Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149) · [简体中文](#简体中文)
+[**Download on Nexus Mods**](https://www.nexusmods.com/phantombladezero/mods/2233?tab=files) · [Required Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149) · [Install and use](#install-and-use) · [简体中文](#简体中文)
 
 One download covers **25 main weapons** and their soulforged forms. It targets light, heavy and charged attacks, weapon swaps, skills and projectiles. Phantom Edges and temporary weapons are excluded. Damage, controls and saves stay unchanged.
+
+## Six main weapons in action · 六把主武器实机演示
+
+**Full demo · 完整演示**　30.5 s · 720p · 30 fps
+
+https://github.com/user-attachments/assets/b595301e-12ee-4a89-9a5d-67730af4c667
+
+Watch the background bend as the blade passes. The six loops follow the video in order and play at normal speed.
+
+留意刀锋划过时背景的弯曲变化。下方六张动图按视频出场顺序排列，均为原速播放。
+
+### Weapon 01 · 主武器 01　00:00.0
+
+![Attack sequence with main weapon 01 · 主武器 01 出招演示](https://github.com/user-attachments/assets/ee646e53-9006-46df-9395-e96bb84228dd)
+
+### Weapon 02 · 主武器 02　00:04.8
+
+![Attack sequence with main weapon 02 · 主武器 02 出招演示](https://github.com/user-attachments/assets/54b8bab7-6374-4ad9-8877-d9aca957bee7)
+
+### Weapon 03 · 主武器 03　00:07.4
+
+![Attack sequence with main weapon 03 · 主武器 03 出招演示](https://github.com/user-attachments/assets/10f3b8c9-6cab-4ced-a1b6-a746cd158d79)
+
+### Weapon 04 · 主武器 04　00:12.8
+
+![Attack sequence with main weapon 04 · 主武器 04 出招演示](https://github.com/user-attachments/assets/6d4a4333-a555-4140-8a78-d3110c31c437)
+
+### Weapon 05 · 主武器 05　00:17.9
+
+![Attack sequence with main weapon 05 · 主武器 05 出招演示](https://github.com/user-attachments/assets/6cb8a037-fed6-4599-b90c-9d12fd758960)
+
+### Weapon 06 · 主武器 06　00:22.6
+
+![Attack sequence with main weapon 06 · 主武器 06 出招演示](https://github.com/user-attachments/assets/ce930f8f-199b-421d-9da9-942d9371ef0d)
 
 ## Install and use
 
@@ -15,7 +49,7 @@ One download covers **25 main weapons** and their soulforged forms. It targets l
 
 **Using [Weapon Flowing Colors](https://www.nexusmods.com/phantombladezero/mods/2199)?** An enabled color pack takes priority for that weapon, even when its own Air Ripples option is selected. Disable recoloring in F9 for that weapon to use this mod. Turn both off for the original effects. Your saved colors are preserved.
 
-**Visual limits** — The menu and effect assignments have been tested in simulation. In-game visuals still need verification. Refraction can be faint on a plain background, and some brief effects and built-in weapon glow may retain color.
+**Visual limits** — The footage shows six main weapons. Other weapons, soulforged forms and individual attacks still need in-game checks. Refraction can be faint on a plain background, and some brief effects and built-in weapon glow may retain color.
 
 ## Uninstall
 
@@ -31,6 +65,8 @@ Exit the game. Disable the mod in Vortex and redeploy. For a manual install, rem
 
 [**在 N 网下载**](https://www.nexusmods.com/phantombladezero/mods/2233?tab=files) · [必装前置 Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149)
 
+[**观看六把主武器实机演示**](https://github.com/user-attachments/assets/b595301e-12ee-4a89-9a5d-67730af4c667) · [查看六张动图](#six-main-weapons-in-action--六把主武器实机演示)
+
 一个安装包覆盖 **25 把主武器**及其铸魂形态，针对轻击、重击、蓄力、武器切换、技能和飞行特效。不处理杀器和临时武器，不改伤害、操作或存档。
 
 ### 安装与使用
@@ -42,7 +78,7 @@ Exit the game. Disable the mod in Vortex and redeploy. For a manual install, rem
 
 **同时使用[武器流光换色](https://www.nexusmods.com/phantombladezero/mods/2199)时**，已开启的换色包对相应武器优先生效，包括换色包自己的「透明波纹」选项。想让这把武器使用本 MOD，可在 F9 关闭对应换色。想看原版效果需两边都关闭。已保存的配色会保留。
 
-**画面限制** — 菜单和特效绑定已通过模拟测试，画面仍需实机确认。纯色背景上折射可能较淡，部分短促特效和武器自带的发光可能保留原色。
+**画面限制** — 实录展示了六把主武器。其他武器、铸魂形态和各招式的表现仍需逐项实测。纯色背景上折射可能较淡，部分短促特效和武器自带的发光可能保留原色。
 
 ### 卸载
 
