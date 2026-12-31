@@ -1,4 +1,4 @@
-# Main Weapon Air Ripples · 主武器透明波纹
+# Remove Weapon Trails – All Main Weapons (Air Ripples) · 全主武器取消刀光特效（保留空气波纹）
 
 Turn colored attack trails into clear ripples that bend the background. One download covers 25 main weapons and their soulforged forms, keeping the blades, timing and swing paths intact.
 
@@ -42,13 +42,13 @@ Watch the background bend as the blade passes. The six loops follow the video in
 
 ## Downloads and requirements · 下载入口与前置
 
-**Required** [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149?tab=files)　·　**Mod** [Main Weapon Air Ripples](https://www.nexusmods.com/phantombladezero/mods/2233?tab=files)
+**Required** [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149?tab=files)　·　**Mod** [Remove Weapon Trails – All Main Weapons (Air Ripples)](https://www.nexusmods.com/phantombladezero/mods/2233?tab=files)
 
 First install? Get two ZIPs, one for the menu and one for the mod. The menu main file includes the loader. Skip it if Mods Menu already works. You can skip Optional files.
 
 Under **Files → Main files**, choose **Mod manager download** for Vortex or **Manual download** for a ZIP. Use one method per package.
 
-**前置** [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149?tab=files)　·　**本体** [主武器透明波纹](https://www.nexusmods.com/phantombladezero/mods/2233?tab=files)
+**前置** [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149?tab=files)　·　**本体** [全主武器取消刀光特效（保留空气波纹）](https://www.nexusmods.com/phantombladezero/mods/2233?tab=files)
 
 首次只需两个 ZIP，前置和本体各一个。前置主包已含加载器，如果已经能正常打开 Mods Menu，只需下载本体。无需另下 Optional files。
 
